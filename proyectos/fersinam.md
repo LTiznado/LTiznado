@@ -1,20 +1,13 @@
-# FersiÑam — catálogo estacional
+# FersiÑam
 
-[Volver al perfil](../README.md)
+[Volver al perfil](../README.md) · [Ver código](https://github.com/LTiznado/dulce-catalogo)
 
-**Tipo:** sitio estático de catálogo y preparación de pedidos.
+Catálogo web de galletas y postres, con pedidos que se coordinan por WhatsApp.
 
-## Trabajo desarrollado
+Armé la página de inicio y el catálogo, organicé las fotos y los datos de los productos e incorporé la selección del pedido para generar el mensaje de WhatsApp. Separé los datos de temporada de las páginas para que fuera más fácil cambiar precios, disponibilidad y destacados.
 
-- Página de inicio y catálogo con identidad visual propia.
-- Organización de productos, precios, disponibilidad y destacados por temporada.
-- Selección de productos y construcción del mensaje de pedido para WhatsApp.
-- Adaptación de la interfaz a diferentes tamaños de pantalla.
-- Organización de fotografías y recursos gráficos, con versiones optimizadas.
-- Datos de campaña y productos separados de la estructura de las páginas para facilitar actualizaciones.
+También trabajé en la adaptación a distintos tamaños de pantalla y en optimizar las imágenes.
 
 **Tecnologías:** HTML, CSS y JavaScript.
 
-**Alcance:** el pedido se coordina por WhatsApp. El sitio no confirma stock automáticamente, no procesa pagos y no incluye un sistema de cuentas o administración de pedidos.
-
-El código y los archivos del proyecto permanecen privados.
+El sitio prepara el pedido; la confirmación de stock y el pago se coordinan por WhatsApp.

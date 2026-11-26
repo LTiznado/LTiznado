@@ -1,24 +1,13 @@
-# SSOMA — gestión preventiva y trazabilidad
+# SSOMA
 
-[Volver al perfil](../README.md)
+[Volver al perfil](../README.md) · [Ver código](https://github.com/LTiznado/Cosapi-ssoma-web)
 
-**Estado:** aplicación en desarrollo y piloto.
+Aplicación web para organizar registros de seguridad, salud ocupacional y medio ambiente.
 
-**Objetivo:** organizar registros de seguridad, salud ocupacional y medio ambiente mediante módulos web y permisos asociados a los proyectos de trabajo.
+He trabajado en la navegación, los formularios y las consultas de los módulos, además de los permisos por proyecto y la validación de datos en el servidor. El proyecto incluye dossier, acciones disciplinarias y otros registros preventivos.
 
-## Trabajo desarrollado
+También trabajé en recibir Reportes Flash desde un bot y permitir la descarga de PDF con control de acceso.
 
-- Estructura modular de navegación, formularios y consultas.
-- Módulos relacionados con acciones disciplinarias, dossier y registros preventivos.
-- Permisos por proyecto y validación de datos del lado del servidor.
-- Trabajo en el modelo de datos y la trazabilidad de operaciones.
-- Integración de recepción de Reporte Flash desde un bot y generación/descarga de PDF con control de acceso.
-- Pruebas de componentes de dominio y rutas del proyecto.
+**Tecnologías:** Next.js, React, TypeScript, PostgreSQL y Prisma.
 
-**Tecnologías:** Next.js, React, TypeScript, PostgreSQL, Prisma y herramientas de pruebas.
-
-## Límites
-
-El proyecto conserva pendientes de integración definitiva, migración y aprobación para producción. La existencia de módulos o pruebas en el repositorio no significa que todos los flujos hayan sido validados con usuarios en producción.
-
-Esta presentación es técnica y no implica una acreditación, certificación ni respaldo de una organización. No se publican registros de trabajadores, incidentes, documentación interna, cuentas ni configuración de acceso.
+Está en desarrollo y piloto. Quedan pendientes de integración, migración y aprobación para producción; no todos los flujos están validados con usuarios reales.

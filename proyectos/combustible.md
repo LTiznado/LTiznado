@@ -1,19 +1,13 @@
-# Control de combustible — aplicación web
+# Control de combustible
 
 [Volver al perfil](../README.md)
 
-**Objetivo:** facilitar la consulta y el análisis de registros de combustible y recorridos de vehículos.
+Tablero web para consultar registros de combustible y recorridos de vehículos.
 
-## Trabajo desarrollado
+Trabajé en filtros por período, indicadores, gráficos de evolución y resúmenes mensuales. También en el tratamiento de lecturas de odómetro, el cálculo de distancias y la exportación a Excel.
 
-- Tablero de indicadores y consultas con filtros por período y otras dimensiones.
-- Gráficos de evolución, resúmenes mensuales y desglose de información.
-- Tratamiento de lecturas de odómetro, aperturas de período y cálculo de distancias.
-- Preparación de exportaciones a Excel.
-- Pruebas de reglas de cálculo y de filtros presentes en el proyecto.
+**Tecnologías:** React, TypeScript, Vinext y ExcelJS.
 
-**Tecnologías:** React, TypeScript, Vinext e integración de datos; ExcelJS para exportaciones.
+Este proyecto y sus mejoras dentro de GESTOR se presentan por separado. Puedes ver esas contribuciones en la [ficha de GESTOR](gestor.md).
 
-**Alcance:** proyecto web con funcionalidades de consulta y análisis. Las correcciones e integración realizadas dentro de GESTOR se describen por separado en la [ficha de contribuciones](gestor.md), para distinguir ambos trabajos.
-
-La documentación pública no incluye consumos, importes, placas, archivos de origen ni conexiones de la organización. Esta ficha no acredita el estado actual de despliegue del sistema.
+El repositorio original incluye datos operativos y rutas internas en su historial. Sigue privado mientras se define una forma de publicar el código sin exponer esa información.

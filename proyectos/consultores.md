@@ -1,19 +1,11 @@
-# Estratega Consultores — maqueta de sitio corporativo
+# Estratega Consultores
 
-[Volver al perfil](../README.md)
+[Volver al perfil](../README.md) · [Ver código](https://github.com/LTiznado/estratega-consultores)
 
-**Tipo:** maqueta demostrativa de presentación web.
+Maqueta de una web de consultoría corporativa. Trabajé en la estructura de servicios, equipo, casos y contacto, el diseño adaptable y las interacciones de la página.
 
-## Trabajo desarrollado
-
-- Estructura de contenidos: servicios, equipo, casos y contacto.
-- Diseño adaptable y jerarquía visual para una web de consultoría.
-- Interacciones y experiencia de exploración de decisiones corporativas.
-- Formulario de contacto con validación visual y respuesta de demostración.
-- Preparación del proyecto para ejecutarlo y revisar su presentación.
+Incluye una experiencia para explorar decisiones corporativas y un formulario de contacto demostrativo que no envía consultas reales.
 
 **Tecnologías:** React, TypeScript, CSS y Vinext.
 
-**Límites:** el formulario no envía consultas reales. La maqueta no acredita una contratación, un despliegue oficial ni una relación comercial con la firma presentada. Los resultados de la experiencia interactiva son orientativos dentro de la demostración.
-
-El repositorio de implementación permanece privado.
+Es una maqueta de presentación, no un sitio oficial ni una acreditación de relación comercial con la firma.
