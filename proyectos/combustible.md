@@ -2,12 +2,12 @@
 
 [Volver al perfil](../README.md) · [Ver la demo pública y su código](https://github.com/LTiznado/combustible-demo)
 
-Tablero web para consultar registros de combustible y recorridos de vehÃ­culos.
+Tablero web para consultar registros de combustible y recorridos de vehículos.
 
-TrabajÃ© en filtros por perÃ­odo, indicadores, grÃ¡ficos de evoluciÃ³n y resÃºmenes mensuales. TambiÃ©n en el tratamiento de lecturas de odÃ³metro, el cÃ¡lculo de distancias y la exportaciÃ³n a Excel.
+Trabajé en filtros por período, indicadores, gráficos de evolución y resúmenes mensuales. También en el tratamiento de lecturas de odómetro, el cálculo de distancias y la exportación a Excel.
 
-**TecnologÃ­as:** React, TypeScript, Vinext y ExcelJS.
+**Tecnologías:** React, TypeScript y ExcelJS. La copia pública se ejecuta con Next.js.
 
 Este proyecto y sus mejoras dentro de GESTOR se presentan por separado. Puedes ver esas contribuciones en la [ficha de GESTOR](gestor.md).
 
-El repositorio original incluye datos operativos y rutas internas en su historial. Sigue privado mientras se define una forma de publicar el cÃ³digo sin exponer esa informaciÃ³n.
+La copia pública utiliza vehículos, personas, importes y documentos ficticios. Conserva las consultas y la exportación; las conexiones empresariales y la edición se retiraron. Tiene historial nuevo. El proyecto original y su historial permanecen privados.
