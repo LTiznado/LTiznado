@@ -1,13 +1,13 @@
 # Control de combustible
 
-[Volver al perfil](../README.md)
+[Volver al perfil](../README.md) · [Ver la demo pública y su código](https://github.com/LTiznado/combustible-demo)
 
-Tablero web para consultar registros de combustible y recorridos de vehículos.
+Tablero web para consultar registros de combustible y recorridos de vehÃ­culos.
 
-Trabajé en filtros por período, indicadores, gráficos de evolución y resúmenes mensuales. También en el tratamiento de lecturas de odómetro, el cálculo de distancias y la exportación a Excel.
+TrabajÃ© en filtros por perÃ­odo, indicadores, grÃ¡ficos de evoluciÃ³n y resÃºmenes mensuales. TambiÃ©n en el tratamiento de lecturas de odÃ³metro, el cÃ¡lculo de distancias y la exportaciÃ³n a Excel.
 
-**Tecnologías:** React, TypeScript, Vinext y ExcelJS.
+**TecnologÃ­as:** React, TypeScript, Vinext y ExcelJS.
 
 Este proyecto y sus mejoras dentro de GESTOR se presentan por separado. Puedes ver esas contribuciones en la [ficha de GESTOR](gestor.md).
 
-El repositorio original incluye datos operativos y rutas internas en su historial. Sigue privado mientras se define una forma de publicar el código sin exponer esa información.
+El repositorio original incluye datos operativos y rutas internas en su historial. Sigue privado mientras se define una forma de publicar el cÃ³digo sin exponer esa informaciÃ³n.
