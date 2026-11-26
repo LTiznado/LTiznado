@@ -1,6 +1,6 @@
 # SSOMA
 
-[Volver al perfil](../README.md) · [Ver código](https://github.com/LTiznado/Cosapi-ssoma-web)
+[Volver al perfil](../README.md)
 
 Aplicación web para organizar registros de seguridad, salud ocupacional y medio ambiente.
 
@@ -11,3 +11,5 @@ También trabajé en recibir Reportes Flash desde un bot y permitir la descarga 
 **Tecnologías:** Next.js, React, TypeScript, PostgreSQL y Prisma.
 
 Está en desarrollo y piloto. Quedan pendientes de integración, migración y aprobación para producción; no todos los flujos están validados con usuarios reales.
+
+El código de este proyecto es privado.
